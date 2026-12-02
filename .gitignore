@@ -1,0 +1,17 @@
+# KiCad backups and temp files
+*-backups/
+*.bak
+*.kicad_prl
+fp-info-cache
+~*.lck
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Fabrication output (upload these under Releases instead)
+gerbers/
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
